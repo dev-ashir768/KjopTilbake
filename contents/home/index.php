@@ -1,5 +1,6 @@
 <?php
-$base_url = 'http://' . $_SERVER['HTTP_HOST'];
+// $base_url = 'http://' . $_SERVER['HTTP_HOST'];
+$base_url = 'https://' . $_SERVER['HTTP_HOST'];
 define('ROOT_PATH', dirname(__DIR__, 2));
 include ROOT_PATH . '/contents/includes/header.php';
 ?>

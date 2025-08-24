@@ -1,5 +1,6 @@
 <?php
-$base_url = 'http://' . $_SERVER['HTTP_HOST'];
+// $base_url = 'http://' . $_SERVER['HTTP_HOST'];
+$base_url = 'https://' . $_SERVER['HTTP_HOST'];
 $tools_base_url = 'https://tools.xn--kjptilbake-1cb.com';
 ?>
 
