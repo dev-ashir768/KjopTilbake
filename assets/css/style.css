@@ -1,0 +1,108 @@
+/* Custom styles to match the new design */
+body {
+  font-family: "Inter", sans-serif;
+  background-color: #ffffff;
+  color: #374151;
+}
+
+/* Define custom colors for easier use */
+:root {
+  --nordic-gray: #374151;
+  --nordic-blue: #3b82f6;
+  --nordic-green: #22c55e;
+  --nordic-orange: #f97316;
+  --nordic-purple: #8b5cf6;
+  --nordic-yellow: #f59e0b;
+}
+
+/* Gradient hero background with blurred shapes */
+.hero-gradient {
+  background-color: #f9fafb;
+  /* fallback */
+  background-image: radial-gradient(at 90% 10%,
+      hsla(217, 89%, 61%, 0.1) 0px,
+      transparent 50%),
+    radial-gradient(at 10% 90%,
+      hsla(146, 79%, 46%, 0.1) 0px,
+      transparent 50%);
+}
+
+/* Interactive category card styles */
+.category-card {
+  position: relative;
+  overflow: hidden;
+  border: 1px solid rgba(0, 0, 0, 0.05);
+  transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+}
+
+.category-card:hover {
+  transform: translateY(-5px) scale(1.02);
+  box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.15);
+}
+
+/* Interactive timeline card styles */
+.timeline-card {
+  overflow: hidden;
+  transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+}
+
+.timeline-card:hover {
+  transform: translateY(-5px) scale(1.02);
+}
+
+/* Shimmer effect on category icon background */
+.icon-bg::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(120deg,
+      transparent,
+      rgba(255, 255, 255, 0.4),
+      transparent);
+  transform: translateX(-100%);
+  transition: transform 0.6s ease;
+}
+
+.category-card:hover .icon-bg::before {
+  transform: translateX(100%);
+}
+
+/* FAQ accordion active state */
+.faq-question.active {
+  background-color: #f0f3ff;
+  /* A light blue for active state */
+}
+
+.faq-question.active .faq-arrow {
+  transform: rotate(180deg);
+}
+
+/* Custom button animation */
+.btn-animate {
+  transition: all 0.3s ease;
+}
+
+.btn-animate:hover {
+  transform: translateY(-2px) scale(1.02);
+  box-shadow: 0 10px 15px -3px rgba(59, 130, 246, 0.3),
+    0 4px 6px -2px rgba(59, 130, 246, 0.2);
+}
+
+/* Faqs animation */
+.faqs-animate {
+  transition: all 0.3s ease;
+}
+
+.faqs-animate:hover {
+  transform: translateY(-2px) scale(1.02);
+  box-shadow: 0 10px 15px -3px rgba(82, 82, 82, 0.3),
+    0 4px 6px -2px rgba(82, 82, 82, 0.2);
+}
+
+/* Active */
+.active {
+  color: #004097;
+  font-weight: 600;
+  border-bottom: 2px solid #004097;
+  transition: all 0.3s ease;
+}
